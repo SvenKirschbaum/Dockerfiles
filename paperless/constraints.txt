@@ -1,6 +1,6 @@
 PyJWT==2.15.1
 cryptography==50.0.2
-fido2==2.2.1
+fido2==2.3.0
 granian==2.8.10
 lxml==6.2.1
 pillow==12.3.0
